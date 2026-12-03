@@ -1,0 +1,8 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "LPELIA: install", "type": "shell", "command": "npm install", "problemMatcher": [] },
+    { "label": "LPELIA: check", "type": "shell", "command": "npm run check", "group": "build", "problemMatcher": ["$tsc"] },
+    { "label": "LPELIA: start", "type": "shell", "command": "npm start", "isBackground": true, "problemMatcher": [] }
+  ]
+}
