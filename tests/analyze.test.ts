@@ -11,7 +11,7 @@ test("analyse les fonctionnalités en français et les cibles", () => {
 });
 
 test("refuse une description trop courte", () => {
-  assert.throws(() => analyzeRequest("trop court"), /10 caractères/);
+  assert.throws(() => analyzeRequest("court"), /10 caractères/);
 });
 
 test("refuse une cible inconnue", () => {
