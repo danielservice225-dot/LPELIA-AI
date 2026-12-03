@@ -9,15 +9,21 @@ LPELIA AI est un serveur MCP en TypeScript qui transforme une demande en langage
 - Node.js 22+
 - VS Code
 
-## Installation (PowerShell)
-```powershell
+## Installation (Windows CMD)
+```cmd
 git clone https://github.com/danielservice225-dot/LPELIA-AI.git
 cd LPELIA-AI
-Copy-Item .env.example .env
+copy .env.example .env
 npm install
 npm run check
 npm start
 ```
+
+Pour tester le protocole MCP, laisse le serveur démarré dans ce terminal, ouvre un second CMD dans le dossier du projet et exécute :
+```cmd
+npm run test:mcp
+```
+Le test vérifie la découverte des cinq outils et appelle `analyze_request` ainsi que `list_providers`.
 
 Le serveur MCP Streamable HTTP écoute sur `http://localhost:3000/mcp`. Vérification : `http://localhost:3000/health`.
 
@@ -41,7 +47,8 @@ Définir au besoin `OPENAI_API_KEY` et/ou `GEMINI_API_KEY` dans `.env`. Ne jamai
 ## Scripts
 - `npm run build` : compilation TypeScript.
 - `npm test` : tests unitaires.
-- `npm run check` : compilation et tests.
+- `npm run check` : compilation et tests unitaires.
+- `npm run test:mcp` : test de connexion au protocole MCP (serveur déjà démarré dans un autre terminal).
 - `npm start` : serveur MCP.
 
 ## Développement
