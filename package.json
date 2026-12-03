@@ -4,10 +4,12 @@
   "private": true,
   "description": "Serveur MCP hybride pour concevoir des squelettes d'applications multi-plateformes",
   "type": "module",
-  "engines": { "node": ">=22" },
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "build": "tsc -p tsconfig.json",
-    "start": "node dist/index.js",
+    "start": "node dist/src/index.js",
     "test": "tsx --test tests/*.test.ts",
     "check": "npm run build && npm test"
   },
